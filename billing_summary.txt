@@ -1,0 +1,2 @@
+Energy: 0.414 kWh | Tariff: 18 | Cost: 7.452
+Energy: 0.414 kWh | Tariff: 36 | Cost: 14.904
